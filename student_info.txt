@@ -1,1 +1,3 @@
-ФИО: волкова дарья
+Student : Volkova Daria
+Group: bi-b-o-241
+university: KFU
