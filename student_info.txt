@@ -1,3 +1,1 @@
-Student : Volkova Daria
-Group: bi-b-o-241
-university: KFU
+Студент: Волкова Дарья
